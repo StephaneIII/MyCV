@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import TopBar from '../Components/TopBar';
 import Footer from '../Components/Footer';
+import Skill from '../Components/Skill';
 
 const skills = [
   ['Frontend-udvikling', 'HTML5, CSS3, JavaScript, TypeScript, JSX; React, Vue, Vite'],
@@ -50,7 +51,7 @@ function App() {
           <Section title="IT-kompetencer">
             <div className="skill-list">
               {skills.map(([title, description]) => (
-                <p key={title}><strong>{title}:</strong> {description} <span className="skill-level">[Superbrugerniveau]</span></p>
+                <Skill key={title} title={title} description={description} level="Superbrugerniveau" />
               ))}
             </div>
           </Section>
