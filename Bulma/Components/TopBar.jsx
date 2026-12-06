@@ -1,7 +1,7 @@
 function TopBar({ darkMode, onToggleTheme }) {
   return (
     <header className="topbar">
-      <button className="theme-toggle" type="button" aria-pressed={darkMode} onClick={onToggleTheme}>
+      <button className={`theme-toggle button is-white${darkMode ? '' : ' is-outlined'}`} type="button" aria-pressed={darkMode} onClick={onToggleTheme}>
         Mørk tilstand
       </button>
       <div className="topbar__circuit topbar__circuit--left" aria-hidden="true" />

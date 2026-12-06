@@ -1,7 +1,12 @@
 function TopBar({ darkMode, onToggleTheme }) {
   return (
     <header className="topbar">
-      <button className="theme-toggle" type="button" aria-pressed={darkMode} onClick={onToggleTheme}>
+      <button
+        className={`absolute top-4 right-5 z-2 cursor-pointer rounded border border-white px-3 py-1.5 text-base focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-300 ${darkMode ? 'bg-white text-slate-900 hover:bg-slate-100' : 'bg-transparent text-white hover:bg-white hover:text-slate-900'}`}
+        type="button"
+        aria-pressed={darkMode}
+        onClick={onToggleTheme}
+      >
         Mørk tilstand
       </button>
       <div className="topbar__circuit topbar__circuit--left" aria-hidden="true" />
