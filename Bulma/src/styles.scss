@@ -24,6 +24,8 @@ $font-display: 'Barlow Condensed', sans-serif;
   --accent: #{$accent};
   --paper: #{$paper};
   --soft: #{$soft};
+  --card-bg: #fbfcfc;
+  --card-border: #bdcdd0;
 }
 
 * {
@@ -155,8 +157,23 @@ p {
 }
 
 .skill-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.skill-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 0.375rem;
+  box-shadow: none;
+  color: var(--ink);
+
+  .card-content {
+    padding: 1rem;
+  }
+
   p {
-    margin-bottom: 11px;
+    margin: 0;
   }
 }
 
@@ -237,6 +254,8 @@ li {
   --muted: #b6c8cf;
   --line: #5da6bd;
   --accent: #77c9f7;
+  --card-bg: #243946;
+  --card-border: #405764;
   min-height: 100vh;
   color: var(--ink);
   background: #172630;

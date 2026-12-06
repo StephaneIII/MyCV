@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap');
 @import 'tailwindcss';
 
-:root { --ink: #142633; --muted: #5b6870; --line: #23718b; --accent: #0877c9; --paper: #fbfcfc; --soft: #eaf2f3; }
+:root { --ink: #142633; --muted: #5b6870; --line: #23718b; --accent: #0877c9; --paper: #fbfcfc; --soft: #eaf2f3; --card-bg: #fbfcfc; --card-border: #bdcdd0; }
 * { box-sizing: border-box; }
 html { background: #d7e0e2; }
 body { margin: 0; color: var(--ink); background: #d7e0e2; font-family: 'DM Sans', sans-serif; }
@@ -39,6 +39,8 @@ li::marker { color: var(--accent); }
   --muted: #b6c8cf;
   --line: #5da6bd;
   --accent: #77c9f7;
+  --card-bg: #243946;
+  --card-border: #405764;
   min-height: 100vh;
   color: var(--ink);
   background: #172630;

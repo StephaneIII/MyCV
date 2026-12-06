@@ -52,7 +52,7 @@ function App() {
 
         <div className="cv-main lg:col-span-8 lg:pl-4">
           <Section title="IT-kompetencer">
-            <div className="skill-list grid gap-3">
+            <div className="skill-list grid gap-4">
               {skills.map(([title, description]) => (
                 <div key={title}>
                   <Skill title={title} description={description} level="Superbrugerniveau" />

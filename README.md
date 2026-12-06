@@ -23,7 +23,7 @@ npm run dev
 
 Open the address printed by Vite. Run `npm run build` in the same directory to create a production build.
 
-Each version has a reusable `Skill` component in its `Components` directory. Pass `title`, `description`, and `level` props to display a skill.
+Each version has a reusable `Skill` card in its `Components` directory. Pass `title`, `description`, and `level` props to display a skill. Bootstrap and Bulma use their card components; Tailwind CSS uses utility classes.
 
 ## Deployment
 

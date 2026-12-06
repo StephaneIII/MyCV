@@ -1,6 +1,10 @@
 function Skill({ title, description, level }) {
   return (
-    <p className="mb-0"><strong>{title}:</strong> {description} <span className="skill-level">[{level}]</span></p>
+    <div className="card skill-card">
+      <div className="card-body">
+        <p className="mb-0"><strong>{title}:</strong> {description} <span className="skill-level">[{level}]</span></p>
+      </div>
+    </div>
   );
 }
 
