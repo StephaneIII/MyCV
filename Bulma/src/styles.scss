@@ -225,3 +225,37 @@ li {
   flex-wrap: wrap;
   gap: 10px;
 }
+
+.theme-toggle {
+  position: absolute;
+  z-index: 2;
+  top: 16px;
+  right: 20px;
+  padding: 8px 12px;
+  border: 1px solid #a9c5d3;
+  border-radius: 6px;
+  background: #102b43;
+  color: #fff;
+  font: 700 0.875rem 'DM Sans', sans-serif;
+  cursor: pointer;
+}
+.theme-toggle:hover { background: #21475e; }
+.theme-toggle:focus-visible { outline: 3px solid #77c9f7; outline-offset: 3px; }
+.theme-toggle[aria-pressed="true"] { background: #dce9eb; color: #102633; }
+.theme-toggle[aria-pressed="true"]:hover { background: #fff; }
+.app[data-theme="dark"] {
+  --ink: #e4edf0;
+  --muted: #b6c8cf;
+  --line: #5da6bd;
+  --accent: #77c9f7;
+  min-height: 100vh;
+  color: var(--ink);
+  background: #172630;
+}
+.app[data-theme="dark"] a { color: #87d0f7; }
+.app[data-theme="dark"] .topbar { background: #0b1722; border-color: #304454; }
+.app[data-theme="dark"] .cv-sidebar { border-color: #405764; }
+.app[data-theme="dark"] .cv-footer { background: #0b1722; }
+@media (max-width: 600px) {
+  .topbar__content { padding-top: 64px; }
+}

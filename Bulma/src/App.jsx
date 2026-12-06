@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import TopBar from '../Components/TopBar';
 import Footer from '../Components/Footer';
 
@@ -18,9 +19,11 @@ function Section({ title, children }) {
 }
 
 function App() {
+  const [darkMode, setDarkMode] = useState(false);
+
   return (
-    <div>
-      <TopBar />
+    <div className="app" data-theme={darkMode ? 'dark' : 'light'}>
+      <TopBar darkMode={darkMode} onToggleTheme={() => setDarkMode(!darkMode)} />
       <main className="cv-page columns is-variable is-7">
         <aside className="cv-sidebar column is-4">
           <Section title="Kort om mig">

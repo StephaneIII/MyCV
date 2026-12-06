@@ -1,6 +1,9 @@
-function TopBar() {
+function TopBar({ darkMode, onToggleTheme }) {
   return (
     <header className="topbar">
+      <button className="theme-toggle" type="button" aria-pressed={darkMode} onClick={onToggleTheme}>
+        Mørk tilstand
+      </button>
       <div className="topbar__circuit topbar__circuit--left" aria-hidden="true" />
       <div className="topbar__content">
         <p className="topbar__name">STÉPHANE <span>KARLSEN</span></p>
